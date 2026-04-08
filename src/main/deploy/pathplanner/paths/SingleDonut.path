@@ -1,0 +1,102 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 2.4530113636363637,
+        "y": 7.3405539772727275
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.868977272727273,
+        "y": 7.829161931818181
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.48153409090909,
+        "y": 4.867599431818181
+      },
+      "prevControl": {
+        "x": 6.4715625,
+        "y": 5.83484375
+      },
+      "nextControl": {
+        "x": 6.4894659329425215,
+        "y": 4.098210754575227
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 5.743636363636364,
+        "y": 1.836235795454545
+      },
+      "prevControl": {
+        "x": 6.661022727272727,
+        "y": 2.5342471590909086
+      },
+      "nextControl": {
+        "x": 5.075670952650379,
+        "y": 1.3280012436173825
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.1695170454545455,
+        "y": 4.000071022727272
+      },
+      "prevControl": {
+        "x": 0.45869318181818197,
+        "y": 2.6738494318181822
+      },
+      "nextControl": {
+        "x": 0.013381411428162182,
+        "y": 4.716141344296546
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.4530113636363637,
+        "y": 7.3405539772727275
+      },
+      "prevControl": {
+        "x": 0.9672443181818182,
+        "y": 7.958792613636364
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}
